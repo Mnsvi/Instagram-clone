@@ -1,0 +1,402 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.wrapper{
+    width: 100%;
+    position: relative;
+}
+
+.instagram{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.sidebar{
+    background-color: #FDFFFF;
+    height: 100%;
+    width: 20%;
+    position: fixed;
+}
+
+.right-container{
+    height: 100%;
+    width: calc(100% - 20%);
+    background-color: #F6F6F3;
+    right: 0;
+    position: fixed;
+}
+
+.topnav{
+    display: flex;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    background-color: #F6F6F3;
+    position: relative;
+}
+
+.leftside{
+    height: 100%;
+    width: calc(100%/2);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.rightside{
+    height: 100%;
+    width: calc(100%/2);
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 20px;
+    right: 0;
+}
+
+.leftside input{
+    width: 400px;
+    padding-left: 10px;
+    padding: 10px 20px;
+    background-color: #FFFEFF;
+    border-radius: 50px;
+    border: none;
+}
+
+.rightside button{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #e8116bda;
+    color: white;
+    border: none;
+}
+
+.rightside i{
+    font-size: 30px;
+    color: rgb(27, 27, 27);
+}
+.bottomnav{
+    height: 15vh;
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+    position: fixed;
+    top: calc(100% - 90vh);
+}
+.bottomnav h1{
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.story-container{
+    height: 100%;
+    max-width: 1500px;
+    display: flex;
+    text-align: center;
+    gap: 30px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.circle-container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.circle{
+    height: 50px;
+    width: 50px;
+    background-color: #fff;
+    padding: 2px;
+    flex-shrink: 0;
+    border-radius: 50px;
+    border: 2px solid #994E6C;
+
+}
+.circle-container p{
+    font-size: 16px;
+}
+
+
+.circle img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50px;
+}
+
+.feed-container{
+    height: calc(100% - 26vh);
+    width: 100%;
+    padding-left:20px ;
+    padding-top: 25px;
+    position: fixed;
+    bottom: 0%;
+    font-size: 12px;
+}
+.feed-container h1{
+    font-weight: 500;
+ 
+}
+.post-container{
+    height: 80vh;
+    width: 100%;
+    overflow: auto;
+    bottom: 0%;
+    position: relative;
+}
+.posts{
+    height: 80vh;
+    width: 50%;
+    margin-bottom: 3%;
+    margin-left: 15%;
+}
+.profile{
+    height: 5vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 20px;
+
+}
+.profile-circle{
+    height: 40px;
+    width: 40px;
+    background-color: #000;
+    border-radius: 50px;
+    overflow: hidden;
+}
+.profile h1{
+    font-size: 18px;
+
+}
+.profile-circle img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.post-image-container{
+    height: 60vh;
+    width: 90%;
+    background-color: #000;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+.post-image-container img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.caption p{
+    font-size: 18px;
+}
+.engagement-section{
+    height: 6vh;
+    width: 100%;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+
+
+
+.left {
+    height: 100vh;
+    width: 20%;
+    background-color: #FFFDFF;
+    position: fixed;
+}
+
+.lefttop {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.i1 {
+    
+    font-size: 35px;
+
+}
+
+.i1 i {
+   background: linear-gradient(22.5deg, purple, orange, rgb(238, 18, 165), red);
+   color: #fafafa;
+}
+
+.profile-img {
+    height: 20vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+}
+
+.circle-img {
+    height: 80px;
+    width: 80px;
+    border-radius: 50px;
+}
+
+.circle-img img {
+    height: 80px;
+    width: 80px;
+    border-radius: 50px;
+    object-fit: cover;
+}
+
+.profile-img h1 {
+    font-weight: 500;
+    font-size: 25px;
+}
+
+.follow {
+    height: 10vh;
+    width: 100%;
+
+    display: flex;
+    gap: 2px;
+}
+
+.line {
+    height: 23px;
+    width: 1.5px;
+    background-color: #000;
+    margin-top: 20px;
+}
+
+.followers {
+    height: 100%;
+    width: calc(100%/3);
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.bio-section {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.bio-section h3 {
+    margin-left: 16px;
+}
+
+.bio {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.bio-line {
+    height: 80%;
+    width: 1.5px;
+    background-color: #000;
+}
+
+.highlights {
+    height: 15vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.highlights h4 {
+    margin-left: 20px;
+}
+
+.c1 {
+    width: 100%;
+    display: flex;
+    margin-left: 20px;
+    gap: 20px;
+   
+}
+
+.hc {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.highlight-circle {
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    background-color: #D1D1D3;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.highlight-circle h1 {
+    font-weight: 400;
+}
+
+.highlight-circle img {
+    height: 100%;
+    width: 100%;
+    border-radius: 50px;
+    object-fit: cover;
+}
+.menu{
+    height: 50vh;
+    width: 100%;
+   
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+   
+}
+.icons{
+    height: 5vh;
+    width: 100%;
+   
+    display: flex;
+    text-align: center;
+    align-items: center;
+    gap: 15px;
+    padding-left: 20px;
+}
